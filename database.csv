@@ -1,7 +1,6 @@
-index, student_name, grade_1, grade_2, grade_3, roll_number
-1, John Doe, 85, 90, 78, 1008
-2, Jane Smith, 92, 88, 95, 1024
-3, Alice Johnson, 75, 80, 85, 1018
-4, Bob Brown, 88, 92, 84, 1011
-5, Charlie Davis, 90, 85, 88, 1005
-6, Charlie Davis, 96, 85, 88, 1005
+index,student_name,grade_1,grade_2,grade_3,roll_number
+1,Charlie Davis,90,85,88,1005
+2,John Doe,85,90,78,1008
+3,Bob Brown,88,92,84,1011
+4,Alice Johnson,75,80,85,1018
+5,Jane Smith,92,88,95,1024

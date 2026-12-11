@@ -162,5 +162,6 @@ while True:
         print("Exiting the application. Goodbye!")
         break
 
+print(database)
 
 cleaning_data(database)
